@@ -1,0 +1,5 @@
+# 29. cikk
+
+(1) Mindaddig, amíg az államadósság a teljes hazai össztermék felét meghaladja, ha az Alkotmánybíróság, az Európai Unió Bírósága, illetve más bíróság vagy jogalkalmazó szerv döntéséből az állam által teljesítendő olyan fizetési kötelezettség fakad, amelynek teljesítésére a központi költségvetésről szóló törvényben e célra előzetesen meghatározott összeg nem elegendő, és a hiányzó összeg a kiegyensúlyozott költségvetési gazdálkodás követelményének sérelme nélkül a központi költségvetésről szóló törvényben más célra meghatározott összeg terhére sem pótolható, tartalmában és elnevezésében is kizárólag és kifejezetten az e kötelezettség teljesítéséhez kapcsolódó, a közös szükségletek fedezéséhez való hozzájárulást kell megállapítani.
+
+(2) Az 1990. május 2-át megelőzően az életüktől vagy szabadságuktól politikai okból jogtalanul megfosztottak és az állam által a tulajdonukban igazságtalanul okozott károk folytán károsodottak számára pénzbeli vagy más vagyoni juttatást biztosító új kárpótlási jogcím jogszabályban nem állapítható meg.
