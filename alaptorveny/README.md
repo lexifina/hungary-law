@@ -32,3 +32,5 @@ Nemzeti Jogszabálytár: https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00
 | 2026-06-20 | Magyarország Alaptörvényének negyedik módosítása | 2011-4301-02-00.25 |
 | 2026-07-19 | Magyarország Alaptörvényének ötödik módosítása | 2011-4301-02-00.26 |
 | 2026-10-01 | Magyarország Alaptörvényének negyedik módosítása | 2011-4301-02-00.27 |
+
+- [notes.json](notes.json): the Nemzeti Jogszabálytár footnotes word for word, and a note on Closing provision 5 and the status of the Transitional Provisions (repealed 2013-04-01).

@@ -1,0 +1,839 @@
+{
+  "status": [
+    {
+      "provision": "Magyarország Alaptörvényének Átmeneti Rendelkezései (2011. december 31.)",
+      "state": "repealed",
+      "by": "Magyarország Alaptörvényének negyedik módosítása (2013. március 25.) 21. cikk (2); parts annulled earlier by 45/2012. (XII. 29.) AB határozat",
+      "date": "2013-04-01",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00",
+      "text": "see alaptorveny-atmeneti-rendelkezesei/notes.json"
+    }
+  ],
+  "notes": [
+    {
+      "provision": "Záró rendelkezések 5. pont",
+      "note": "A negyedik módosítás (2013. március 25.) 19. cikk (2) bekezdésével megállapított szöveg: „Az Alaptörvény hatálybalépése előtt meghozott alkotmánybírósági határozatok hatályukat vesztik. E rendelkezés nem érinti az ezen határozatok által kifejtett joghatásokat.”",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "lábjegyzet 1",
+      "note": "Magyarország Alaptörvényét az Országgyűlés a 2011. április 18-i ülésnapján fogadta el.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az E) cikk (2) bekezdése",
+      "note": "Az E) cikk (2) bekezdése az Alaptörvény hetedik módosítása (2018. június 28.) 2. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az F) cikk (2) bekezdése",
+      "note": "Az F) cikk (2) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés b) pontja, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk a) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A G) cikk (3) bekezdése",
+      "note": "A G) cikk (3) bekezdése a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 1. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az I) cikk (4) bekezdése",
+      "note": "Az I) cikk (4) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 1. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az L) cikk (1) bekezdése",
+      "note": "Az L) cikk (1) bekezdése a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 2. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A P) cikk",
+      "note": "A P) cikk az Alaptörvény harmadik módosítása (2012. december 21.) 1. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A P) cikk (2) bekezdése",
+      "note": "A P) cikk (2) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés c) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az R) cikk (4) bekezdését",
+      "note": "Az R) cikk (4) bekezdését az Alaptörvény hetedik módosítása (2018. június 28.) 3. cikke iktatta be, szövege az Alaptörvény tizenkettedik módosítása (2023. december 12.) 1. cikkével megállapított, a Magyarország Alaptörvényének tizenhatodik módosítása (2026. június 15.) 3. cikke szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az S) cikk (3) bekezdése",
+      "note": "Az S) cikk (3) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 2. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A T) cikk (1) bekezdése",
+      "note": "A T) cikk (1) bekezdése az Alaptörvény kilencedik módosítása (2020. december 22.) 2. cikkével megállapított, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk b) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A T) cikk (2) bekezdése",
+      "note": "A T) cikk (2) bekezdése az Alaptörvény kilencedik módosítása (2020. december 22.) 2. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az U) cikket",
+      "note": "Az U) cikket az Alaptörvény negyedik módosítása (2013. március 25.) 3. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A VI. cikk",
+      "note": "A VI. cikk az Alaptörvény hetedik módosítása (2018. június 28.) 4. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A VI. cikk (4) bekezdése",
+      "note": "A VI. cikk (4) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 2. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A VII. cikk (2) bekezdése",
+      "note": "A VII. cikk (2) bekezdése az Alaptörvény ötödik módosítása (2013. szeptember 26.) 1. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A VII. cikk (3) bekezdése",
+      "note": "A VII. cikk (3) bekezdése az Alaptörvény ötödik módosítása (2013. szeptember 26.) 1. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A VII. cikk (4) bekezdését",
+      "note": "A VII. cikk (4) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 4. cikk (2) bekezdése iktatta be, szövege az Alaptörvény ötödik módosítása (2013. szeptember 26.) 1. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A VII. cikk (5) bekezdését",
+      "note": "A VII. cikk (5) bekezdését az Alaptörvény ötödik módosítása (2013. szeptember 26.) 1. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A IX. cikk (3) bekezdése",
+      "note": "A IX. cikk (3) bekezdése az Alaptörvény ötödik módosítása (2013. szeptember 26.) 2. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A IX. cikk (4) bekezdését",
+      "note": "A IX. cikk (4) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 5. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A IX. cikk (5) bekezdését",
+      "note": "A IX. cikk (5) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 5. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A IX. cikk (6) bekezdését",
+      "note": "A IX. cikk (6) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 5. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A X. cikk (3) bekezdése",
+      "note": "A X. cikk (3) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 6. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XI. cikk (3) bekezdését",
+      "note": "A XI. cikk (3) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 7. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XIII. cikk (1) bekezdése",
+      "note": "A XIII. cikk (1) bekezdése a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 3. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XIV. cikk (1) bekezdése",
+      "note": "A XIV. cikk (1) bekezdése az Alaptörvény hetedik módosítása (2018. június 28.) 5. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XIV. cikk (2) bekezdése",
+      "note": "A XIV. cikk (2) bekezdése az Alaptörvény hetedik módosítása (2018. június 28.) 5. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XIV. cikk (3) bekezdése",
+      "note": "A XIV. cikk (3) bekezdése az Alaptörvény hetedik módosítása (2018. június 28.) 5. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XIV. cikk (4) bekezdését",
+      "note": "A XIV. cikk (4) bekezdését az Alaptörvény hetedik módosítása (2018. június 28.) 5. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XIV. cikk (5) bekezdését",
+      "note": "A XIV. cikk (5) bekezdését az Alaptörvény hetedik módosítása (2018. június 28.) 5. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XV. cikk (4) bekezdése",
+      "note": "A XV. cikk (4) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés e) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XV. cikk (5) bekezdése",
+      "note": "A XV. cikk (5) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés f) pontja, a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 9. cikke szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XVI. cikk (1) bekezdése",
+      "note": "A XVI. cikk (1) bekezdése a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 4. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XVII. cikk (2) bekezdése",
+      "note": "A XVII. cikk (2) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés g) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XIX. cikk (1) bekezdése",
+      "note": "A XIX. cikk (1) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés h) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XX. cikk (3) bekezdését",
+      "note": "A XX. cikk (3) bekezdését a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 5. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXII. cikk",
+      "note": "A XXII. cikk az Alaptörvény negyedik módosítása (2013. március 25.) 8. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXII. cikk (1) bekezdése",
+      "note": "A XXII. cikk (1) bekezdése az Alaptörvény hetedik módosítása (2018. június 28.) 6. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXII. cikk (2) bekezdése",
+      "note": "A XXII. cikk (2) bekezdése az Alaptörvény hetedik módosítása (2018. június 28.) 6. cikk (2) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXII. cikk (3) bekezdése",
+      "note": "A XXII. cikk (3) bekezdése az Alaptörvény hetedik módosítása (2018. június 28.) 6. cikk (2) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXIII. cikk",
+      "note": "A XXIII. cikk a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 1. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXVI. cikk",
+      "note": "A XXVI. cikk az Alaptörvény tizenkettedik módosítása (2023. december 12.) 2. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXVII. cikk (1) bekezdése",
+      "note": "A XXVII. cikk (1) bekezdése a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 6. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXIX. cikk (3) bekezdése",
+      "note": "A XXIX. cikk (3) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 9. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXXI. cikk (1) bekezdése",
+      "note": "A XXXI. cikk (1) bekezdése az Alaptörvény tizenkettedik módosítása (2023. december 12.) 3. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXXI. cikk (3) bekezdése",
+      "note": "A XXXI. cikk (3) bekezdése az Alaptörvény kilencedik módosítása (2020. december 22.) 4. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A XXXI. cikk (4) bekezdése",
+      "note": "A XXXI. cikk (4) bekezdése az Alaptörvény kilencedik módosítása (2020. december 22.) 4. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 1. cikk (2) bekezdés e) pontja",
+      "note": "Az 1. cikk (2) bekezdés e) pontja az Alaptörvény nyolcadik módosítása (2019. december 12.) 1. cikkével megállapított, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk c) pontja és 8. cikk 3. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 1. cikk (2) bekezdés h) pontja",
+      "note": "Az 1. cikk (2) bekezdés h) pontja az Alaptörvény kilencedik módosítása (2020. december 22.) 5. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 1. cikk (3) bekezdését",
+      "note": "Az 1. cikk (3) bekezdését az Alaptörvény kilencedik módosítása (2020. december 22.) 5. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 5. cikk (4) bekezdése",
+      "note": "Az 5. cikk (4) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés j) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 5. cikk (6) bekezdése",
+      "note": "Az 5. cikk (6) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés k) pontja, az Alaptörvény ötödik módosítása (2013. szeptember 26.) 6. cikk (1) bekezdése szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 5. cikk (7) bekezdése",
+      "note": "Az 5. cikk (7) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 10. cikk (1) bekezdésével megállapított, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 4. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 5. cikk (9) bekezdését",
+      "note": "Az 5. cikk (9) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 10. cikk (2) bekezdése iktatta be, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 5. pontja hatályon kívül helyezte.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 7. cikk (1) bekezdése",
+      "note": "A 7. cikk (1) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk d) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 7. cikk (3) bekezdése",
+      "note": "A 7. cikk (3) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 6. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 8. cikk (3) bekezdés h) pontja",
+      "note": "A 8. cikk (3) bekezdés h) pontja az Alaptörvény kilencedik módosítása (2020. december 22.) 6. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 9. cikk (3) bekezdés i) pontja",
+      "note": "A 9. cikk (3) bekezdés i) pontja az Alaptörvény negyedik módosítása (2013. március 25.) 11. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 9. cikk (3) bekezdés j) pontja",
+      "note": "A 9. cikk (3) bekezdés j) pontja az Alaptörvény nyolcadik módosítása (2019. december 12.) 2. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 9. cikk (3) bekezdés l) pontja",
+      "note": "A 9. cikk (3) bekezdés l) pontja az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés m) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 9. cikk (3) bekezdés n) pontját",
+      "note": "A 9. cikk (3) bekezdés n) pontját az Alaptörvény tizenharmadik módosítása (2024. június 11.) 1. cikk (1) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 9. cikk (4) bekezdés g) pontját",
+      "note": "A 9. cikk (4) bekezdés g) pontját az Alaptörvény tizenharmadik módosítása (2024. június 11.) 4. cikke hatályon kívül helyezte.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 9. cikk (4) bekezdés i) pontja",
+      "note": "A 9. cikk (4) bekezdés i) pontja a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 10. cikke szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 9. cikk (8) bekezdését",
+      "note": "A 9. cikk (8) bekezdését az Alaptörvény tizenharmadik módosítása (2024. június 11.) 1. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 12. cikk (5) bekezdése",
+      "note": "A 12. cikk (5) bekezdése az Alaptörvény első módosítása (2012. június 18.) 1. cikk (2) bekezdése szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 13. cikk (2) bekezdése",
+      "note": "A 13. cikk (2) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés n) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 16. cikk (3) bekezdése",
+      "note": "A 16. cikk (3) bekezdése a Magyarország Alaptörvényének tizenhatodik módosítása (2026. június 15.) 1. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 17. cikk (3) bekezdése",
+      "note": "A 17. cikk (3) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk e) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 20. cikk (2) bekezdés h) pontját",
+      "note": "A 20. cikk (2) bekezdés h) pontját a Magyarország Alaptörvényének tizenhatodik módosítása (2026. június 15.) 2. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (2) bekezdés b) pontja",
+      "note": "A 24. cikk (2) bekezdés b) pontja az Alaptörvény negyedik módosítása (2013. március 25.) 12. cikk (1) bekezdésével megállapított, az Alaptörvény ötödik módosítása (2013. szeptember 26.) 6. cikk (2) bekezdése szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (2) bekezdés e) pontja",
+      "note": "A 24. cikk (2) bekezdés e) pontja az Alaptörvény nyolcadik módosítása (2019. december 12.) 3. cikkével megállapított, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk f) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (3) bekezdés a) pontja",
+      "note": "A 24. cikk (3) bekezdés a) pontja az Alaptörvény ötödik módosítása (2013. szeptember 26.) 6. cikk (3) bekezdése szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (3) bekezdés c) pontja",
+      "note": "A 24. cikk (3) bekezdés c) pontja az Alaptörvény ötödik módosítása (2013. szeptember 26.) 6. cikk (3) bekezdése szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (4) bekezdése",
+      "note": "A 24. cikk (4) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 12. cikk (3) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (5) bekezdése",
+      "note": "A 24. cikk (5) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 12. cikk (3) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (5) bekezdés b) pontja",
+      "note": "A 24. cikk (5) bekezdés b) pontja az Alaptörvény nyolcadik módosítása (2019. december 12.) 4. cikkével megállapított, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk g) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (6) bekezdését",
+      "note": "A 24. cikk (6) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 12. cikk (4) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (7) bekezdését",
+      "note": "A 24. cikk (7) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 12. cikk (4) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (8) bekezdését",
+      "note": "A 24. cikk (8) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 12. cikk (4) bekezdése iktatta be, szövege a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 2. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. cikk (9) bekezdését",
+      "note": "A 24. cikk (9) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 12. cikk (4) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 25. cikk",
+      "note": "A 25. cikk a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 3. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 26. cikk (2) bekezdése",
+      "note": "A 26. cikk (2) bekezdése az Alaptörvény nyolcadik módosítása (2019. december 12.) 6. cikkével megállapított, Magyarország Alaptörvényének tizennegyedik módosítása 3. és 4. cikke szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 26. cikk (3) bekezdése",
+      "note": "A 26. cikk (3) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 4. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 26. cikk (4) bekezdését",
+      "note": "A 26. cikk (4) bekezdését a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 4. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 27. cikk (4) bekezdését",
+      "note": "A 27. cikk (4) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 14. cikke iktatta be, hatályon kívül helyezte az Alaptörvény ötödik módosítása (2013. szeptember 26.) 7. cikk (1) bekezdése.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 28. cikk",
+      "note": "A 28. cikk az Alaptörvény hetedik módosítása (2018. június 28.) 8. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 29. cikk (1) bekezdése",
+      "note": "A 29. cikk (1) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés r) pontja, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk h) pontja és 8. cikk 7. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 29. cikk (2) bekezdés",
+      "note": "A 29. cikk (2) bekezdés nyitó szövegrésze az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés s) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 29. cikk (2) bekezdés a) pontja",
+      "note": "A 29. cikk (2) bekezdés a) pontja az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés t) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 29. cikk (2) bekezdés b) pontja",
+      "note": "A 29. cikk (2) bekezdés b) pontja a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk i) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 29. cikk (2) bekezdés d) pontja",
+      "note": "A 29. cikk (2) bekezdés d) pontja az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés u) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 29. cikk (3) bekezdése",
+      "note": "A 29. cikk (3) bekezdése a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 7. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 29. cikk (4) bekezdése",
+      "note": "A 29. cikk (4) bekezdése a Magyarország Alaptörvényének tizennegyedik módosítása 1. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 32. cikk (4) bekezdése",
+      "note": "A 32. cikk (4) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk j) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 32. cikk (5) bekezdése",
+      "note": "A 32. cikk (5) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 21. cikk (1) bekezdés v) pontja, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk k) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 33. cikk (2) bekezdése",
+      "note": "A 33. cikk (2) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk l) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 34. cikk (3) bekezdése",
+      "note": "A 34. cikk (3) bekezdése az Alaptörvény negyedik módosítása (2013. március 25.) 15. cikkével megállapított, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk m) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 34. cikk (4) bekezdése",
+      "note": "A 34. cikk (4) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 7. cikk n) pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 35. cikk (2) bekezdése",
+      "note": "A 35. cikk (2) bekezdése az Alaptörvény tizenegyedik módosítása (2022. július 19.) 1. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 37. cikk (4) bekezdését",
+      "note": "A 37. cikk (4) bekezdését a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 8. pontja hatályon kívül helyezte.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 37. cikk (5) bekezdését",
+      "note": "A 37. cikk (5) bekezdését a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 8. pontja hatályon kívül helyezte.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 37. cikk (6) bekezdését",
+      "note": "A 37. cikk (6) bekezdését az Alaptörvény negyedik módosítása (2013. március 25.) 17. cikk (2) bekezdése iktatta be, szövege az Alaptörvény ötödik módosítása (2013. szeptember 26.) 4. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 37. cikk (7) bekezdését",
+      "note": "A 37. cikk (7) bekezdését az Alaptörvény ötödik módosítása (2013. szeptember 26.) 7. cikk (2) bekezdése hatályon kívül helyezte, újonnan az Alaptörvény tizenharmadik módosítása (2024. június 11.) 2. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 38. cikk (6) bekezdését",
+      "note": "A 38. cikk (6) bekezdését az Alaptörvény kilencedik módosítása (2020. december 22.) 7. cikke iktatta be, a Magyarország Alaptörvényének tizenhatodik módosítása (2026. június 15.) 4. cikke hatályon kívül helyezte.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 39. cikk (3) bekezdését",
+      "note": "A 39. cikk (3) bekezdését az Alaptörvény kilencedik módosítása (2020. december 22.) 8. cikke iktatta be, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 9. pontja hatályon kívül helyezte.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 40. cikk",
+      "note": "A 40. cikk a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 10. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 41. cikk (1) bekezdése",
+      "note": "A 41. cikk (1) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 11. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 41. cikk (2) bekezdése",
+      "note": "A 41. cikk (2) bekezdése az Alaptörvény ötödik módosítása (2013. szeptember 26.) 5. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 41. cikk (3) bekezdése",
+      "note": "A 41. cikk (3) bekezdése az Alaptörvény ötödik módosítása (2013. szeptember 26.) 5. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 41. cikk (4) bekezdése",
+      "note": "A 41. cikk (4) bekezdése az Alaptörvény ötödik módosítása (2013. szeptember 26.) 5. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 41. cikk (5) bekezdése",
+      "note": "A 41. cikk (5) bekezdése az Alaptörvény ötödik módosítása (2013. szeptember 26.) 5. cikk (1) bekezdésével megállapított, a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 12. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 41. cikk (6) bekezdését",
+      "note": "A 41. cikk (6) bekezdését az Alaptörvény ötödik módosítása (2013. szeptember 26.) 5. cikk (2) bekezdése iktatta be, szövege a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 13. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 42. cikket",
+      "note": "A 42. cikket az Alaptörvény ötödik módosítása (2013. szeptember 26.) 7. cikk (3) bekezdése hatályon kívül helyezte, újonnan a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 5. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 43. cikk (4) bekezdése",
+      "note": "A 43. cikk (4) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 14. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 44. cikk (3) bekezdését",
+      "note": "A 44. cikk (3) bekezdését a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 15. pontja hatályon kívül helyezte.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 45. cikk (2) bekezdése",
+      "note": "A 45. cikk (2) bekezdése az Alaptörvény kilencedik módosítása (2020. december 22.) 9. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 45. cikk (3) bekezdése",
+      "note": "A 45. cikk (3) bekezdése az Alaptörvény kilencedik módosítása (2020. december 22.) 9. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 45. cikk (6) bekezdését",
+      "note": "A 45. cikk (6) bekezdését az Alaptörvény tizenkettedik módosítása (2023. december 12.) 4. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 45. cikk (7) bekezdését",
+      "note": "A 45. cikk (7) bekezdését az Alaptörvény tizenkettedik módosítása (2023. december 12.) 4. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 45. cikk (8) bekezdését",
+      "note": "A 45. cikk (8) bekezdését az Alaptörvény tizenkettedik módosítása (2023. december 12.) 4. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 46. cikk (1) bekezdése",
+      "note": "A 46. cikk (1) bekezdése az Alaptörvény hetedik módosítása (2018. június 28.) 9. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 47. cikk",
+      "note": "A 47. cikk az Alaptörvény tizenharmadik módosítása (2024. június 11.) 3. cikkével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 52. cikk (5) bekezdése",
+      "note": "Az 52. cikk (5) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 16. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 53. cikk (1) bekezdése",
+      "note": "Az 53. cikk (1) bekezdése a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 8. cikkével megállapított, nyitó szövegrésze a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 17. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 54. cikk (1) bekezdése",
+      "note": "Az 54. cikk (1) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 18. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 54. cikk (8) bekezdése",
+      "note": "Az 54. cikk (8) bekezdése a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 8. cikk 19. pontja szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 56. cikk (1) bekezdése",
+      "note": "Az 56. cikk (1) bekezdése a Magyarország Alaptörvényének tizenötödik módosítása (2025. április 14.) 11. cikke szerint módosított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 3. pont",
+      "note": "A 3. pont az Alaptörvény negyedik módosítása (2013. március 25.) 19. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "Az 5. pontot",
+      "note": "Az 5. pontot az Alaptörvény első módosítása (2012. június 18.) 1. cikk (1) bekezdése iktatta be, szövege az Alaptörvény negyedik módosítása (2013. március 25.) 19. cikk (2) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 6. pontot",
+      "note": "A 6. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 7. pontot",
+      "note": "A 7. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 8. pontot",
+      "note": "A 8. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 9. pontot",
+      "note": "A 9. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 10. pontot",
+      "note": "A 10. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 11. pontot",
+      "note": "A 11. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 12. pontot",
+      "note": "A 12. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 13. pontot",
+      "note": "A 13. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 14. pontot",
+      "note": "A 14. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 15. pontot",
+      "note": "A 15. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be, hatályon kívül helyezte Magyarország Alaptörvényének tizennegyedik módosítása 5. cikke.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 16. pontot",
+      "note": "A 16. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 17. pontot",
+      "note": "A 17. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 18. pontot",
+      "note": "A 18. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 19. pontot",
+      "note": "A 19. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 20. pontot",
+      "note": "A 20. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 21. pontot",
+      "note": "A 21. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 22. pontot",
+      "note": "A 22. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 23. pontot",
+      "note": "A 23. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 24. pontot",
+      "note": "A 24. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 25. pontot",
+      "note": "A 25. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 26. pontot",
+      "note": "A 26. pontot az Alaptörvény negyedik módosítása (2013. március 25.) 20. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 27. pontot",
+      "note": "A 27. pontot újonnan az Alaptörvény tizenegyedik módosítása (2022. július 19.) 2. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 28. pontot",
+      "note": "A 28. pontot újonnan az Alaptörvény tizenegyedik módosítása (2022. július 19.) 3. cikke iktatta be, szövege a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 6. cikk (1) bekezdésével megállapított szöveg.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 29. pontot",
+      "note": "A 29. pontot az Alaptörvény tizenkettedik módosítása (2023. december 12.) 5. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 30. pontot",
+      "note": "A 30. pontot a Magyarország Alaptörvényének tizennegyedik módosítása 2. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 31. pontot",
+      "note": "A 31. pontot a Magyarország Alaptörvényének tizennegyedik módosítása 2. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 32. pontot",
+      "note": "A 32. pontot a Magyarország Alaptörvényének tizennegyedik módosítása 2. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 33. pontot",
+      "note": "A 33. pontot a Magyarország Alaptörvényének tizenhatodik módosítása (2026. június 15.) 5. cikke iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 34. pontot",
+      "note": "A 34. pontot a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 6. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 35. pontot",
+      "note": "A 35. pontot a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 6. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 36. pontot",
+      "note": "A 36. pontot a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 6. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 37. pontot",
+      "note": "A 37. pontot a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 6. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 38. pontot",
+      "note": "A 38. pontot a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 6. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    },
+    {
+      "provision": "A 39. pontot",
+      "note": "A 39. pontot a Magyarország Alaptörvényének tizenhetedik módosítása (2026. július 13.) 6. cikk (2) bekezdése iktatta be.",
+      "source": "https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00"
+    }
+  ]
+}
